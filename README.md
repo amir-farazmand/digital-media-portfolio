@@ -1,6 +1,8 @@
 # Digital Media Portfolio
 
-Interaktives Lebenslauf- und Portfolio-Projekt (DE/EN) mit Druck-/PDF-Ansicht.
+Interaktives Lebenslauf- und Portfolio-Projekt (DE/EN) im Neubrutalism-Stil mit Druck-/PDF-Ansicht.
+
+- **Live Demo:** https://amir-farazmand.github.io/digital-media-portfolio/
 
 ## Tech Stack
 - HTML5, Bootstrap 5
